@@ -1,0 +1,1 @@
+02D690 14 E0 00 00 <data.items.pokeball.catchrates> E4 3B 02 02 6C 3D 02 02
