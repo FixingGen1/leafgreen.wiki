@@ -1,5 +1,9 @@
 Welcome to the leafgreen wiki!
 
+> [!NOTE]
+> 
+> Please Note: Moved to Google docs
+
 ### How to change starters
 ![image](https://github.com/user-attachments/assets/d6dfd44b-69f8-4447-acab-1a4863d3d163)
 
